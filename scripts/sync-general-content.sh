@@ -107,7 +107,7 @@ cat > "$ROOT_DIR/content/docs/specification/meta.json" <<EOF
     "identity",
     "margo-management-interface",
     "applications",
-    "margo-devices",
+    "workload-targets",
     "observability",
     "extensibility",
     "specification-version-management",
