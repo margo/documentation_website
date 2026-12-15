@@ -45,21 +45,25 @@ export default function HomePage() {
             <div className="mt-8 rounded-2xl border border-fd-primary/20 bg-fd-primary/5 p-6 text-left sm:p-8">
               <div className="mb-3 inline-flex items-center gap-2 rounded-full bg-fd-primary/10 px-4 py-1.5 text-sm font-semibold text-fd-primary">
                 <Sparkles className="h-4 w-4" />
-                Preview Release 3 now available
+                Preview Release 4 now available
               </div>
               <p className="text-sm leading-relaxed text-fd-muted-foreground sm:text-base">
-                A key highlight of PR3 is the introduction of Margo’s
-                Identity and Authorisation Framework, bringing a more
-                structured approach to how applications, users and
-                capabilities can be securely identified and authorised
-                across the industrial edge. Alongside this, PR3 introduces
-                several key enhancements, including OCI-based Compose, RFC
-                9457 integration, version management, the evolution from
-                roles to capabilities, and further specification
-                extensions. Together, these updates continue to strengthen
-                the Margo specification and broaden its practical
-                applicability as an open approach to interoperable
-                industrial edge application management.
+                PR4 marks a structural milestone for the Margo
+                specification. The core specification has been split from
+                the individual deployment technology specifications, with
+                Helm and Compose now defined independently so that new
+                deployment technologies can be added without changes to the
+                core. Alongside this, “devices” have been renamed to
+                “Workload Targets”, and device capabilities have been
+                replaced by profile characteristics defined by each
+                deployment technology. PR4 also matures the Margo Identity
+                and Authorisation Framework introduced in PR3, incorporating
+                the outcomes of a pre-draft security review, adding
+                credential provisioning and acquisition guidance, and
+                updating Margo’s security policy. Together, these changes
+                make the specification more modular, more precise in its
+                terminology, and better prepared for broader industry
+                adoption.
               </p>
             </div>
             <div className="mt-8 inline-flex items-center gap-2 text-sm text-fd-muted-foreground">
@@ -99,7 +103,7 @@ export default function HomePage() {
             </div>
             <div className="mt-8 rounded-lg bg-amber-500/10 border border-amber-500/20 px-4 py-3 text-center">
               <p className="text-xs text-amber-700 dark:text-amber-400">
-                ⚠️ Pre-draft stage: The APIs are incomplete and subject to change at this point. However, implementing PR1 would be very useful for building prototypes. It provides a useful way to get a head start and to ensure that the spec has the appropriate scope. GA1 will include stable APIs and conformance tools. 
+                ⚠️ Pre-draft stage: The APIs are incomplete and subject to change at this point. However, implementing PR4 would be very useful for building prototypes. It provides a useful way to get a head start and to ensure that the spec has the appropriate scope. GA1 will include stable APIs and conformance tools. 
               </p>
             </div>
           </div>
@@ -149,7 +153,7 @@ export default function HomePage() {
                 </div>
                 <div className="flex items-center justify-between rounded-lg border border-fd-border bg-fd-muted/30 px-4 py-3 opacity-60">
                   <span className="text-sm font-medium text-fd-muted-foreground">
-                    What is Margo Preview Release 1?
+                    What is Margo Preview Release 4?
                   </span>
                   <span className="text-xs text-fd-muted-foreground">
                     (Coming Soon)
